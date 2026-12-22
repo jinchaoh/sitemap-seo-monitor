@@ -1,5 +1,22 @@
 {
-  "sites": [],
+  "sites": [
+    {
+      "name": "audiodownloadermate.com",
+      "url": "https://audiodownloadermate.com/sitemap.xml"
+    },
+    {
+      "name": "easyscribe.ai",
+      "url": "https://easyscribe.ai/sitemap.xml"
+    },
+    {
+      "name": "conversion-tool.com",
+      "url": "https://www.conversion-tool.com/sitemap_index.xml"
+    },
+    {
+      "name": "ytddownloader.com",
+      "url": "https://ytddownloader.com/sitemap.xml"
+    }
+  ],
   "genReadme": true,
   "output_dir": "data"
 }
